@@ -1,0 +1,1619 @@
+{
+  "category": "Parking Puzzle / Beginner",
+  "source": {
+    "file": "/Users/seven/Library/Mobile Documents/com~apple~CloudDocs/保育園/駐車場パズル.pdf",
+    "page": 5,
+    "range": "065-080",
+    "notes": "Imported in the same stage format and validated for playable 6x6 placement."
+  },
+  "stages": [
+    {
+      "id": "parking_pdf_065",
+      "name": "Parking Puzzle 065",
+      "best": 16,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "C",
+          "row": 1,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "D",
+          "row": 2,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "G",
+          "row": 0,
+          "col": 5,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "H",
+          "row": 4,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "I",
+          "row": 4,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "J",
+          "row": 5,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "K",
+          "row": 5,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_066",
+      "name": "Parking Puzzle 066",
+      "best": 15,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 2,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "C",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        },
+        {
+          "id": "D",
+          "row": 0,
+          "col": 2,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "E",
+          "row": 0,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 1,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "H",
+          "row": 2,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "I",
+          "row": 4,
+          "col": 3,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "J",
+          "row": 5,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_067",
+      "name": "Parking Puzzle 067",
+      "best": 16,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "D",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 4,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "F",
+          "row": 1,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "H",
+          "row": 2,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "J",
+          "row": 3,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "K",
+          "row": 4,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "L",
+          "row": 4,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "M",
+          "row": 5,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_068",
+      "name": "Parking Puzzle 068",
+      "best": 15,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "D",
+          "row": 0,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "H",
+          "row": 3,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "J",
+          "row": 3,
+          "col": 5,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "K",
+          "row": 4,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "L",
+          "row": 5,
+          "col": 2,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "M",
+          "row": 4,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#b45309"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_069",
+      "name": "Parking Puzzle 069",
+      "best": 15,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 1,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "D",
+          "row": 2,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "G",
+          "row": 4,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "H",
+          "row": 4,
+          "col": 3,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "I",
+          "row": 5,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        },
+        {
+          "id": "J",
+          "row": 5,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#eab308"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_070",
+      "name": "Parking Puzzle 070",
+      "best": 16,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "H",
+          "row": 3,
+          "col": 1,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        },
+        {
+          "id": "I",
+          "row": 5,
+          "col": 3,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#eab308"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_071",
+      "name": "Parking Puzzle 071",
+      "best": 17,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 1,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        },
+        {
+          "id": "H",
+          "row": 2,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 5,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "J",
+          "row": 4,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "K",
+          "row": 4,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "L",
+          "row": 5,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "M",
+          "row": 5,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#111827"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_072",
+      "name": "Parking Puzzle 072",
+      "best": 16,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "C",
+          "row": 1,
+          "col": 0,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 1,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "H",
+          "row": 3,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "I",
+          "row": 4,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#b45309"
+        },
+        {
+          "id": "J",
+          "row": 4,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "K",
+          "row": 5,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_073",
+      "name": "Parking Puzzle 073",
+      "best": 20,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "H",
+          "row": 2,
+          "col": 3,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#b45309"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "J",
+          "row": 3,
+          "col": 5,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "K",
+          "row": 4,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "L",
+          "row": 5,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "M",
+          "row": 5,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_074",
+      "name": "Parking Puzzle 074",
+      "best": 17,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "C",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "F",
+          "row": 3,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "G",
+          "row": 3,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "H",
+          "row": 3,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "J",
+          "row": 4,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "K",
+          "row": 4,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "L",
+          "row": 5,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_075",
+      "name": "Parking Puzzle 075",
+      "best": 18,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 2,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "D",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "F",
+          "row": 1,
+          "col": 3,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#b45309"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "H",
+          "row": 3,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "J",
+          "row": 4,
+          "col": 2,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "K",
+          "row": 5,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_076",
+      "name": "Parking Puzzle 076",
+      "best": 19,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#b45309"
+        },
+        {
+          "id": "F",
+          "row": 1,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "G",
+          "row": 1,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "H",
+          "row": 2,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "J",
+          "row": 3,
+          "col": 3,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "K",
+          "row": 5,
+          "col": 3,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_077",
+      "name": "Parking Puzzle 077",
+      "best": 16,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 1,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f97316"
+        },
+        {
+          "id": "G",
+          "row": 4,
+          "col": 2,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "H",
+          "row": 4,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "I",
+          "row": 5,
+          "col": 2,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_078",
+      "name": "Parking Puzzle 078",
+      "best": 15,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#b45309"
+        },
+        {
+          "id": "D",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 2,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "H",
+          "row": 2,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        },
+        {
+          "id": "J",
+          "row": 4,
+          "col": 0,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#eab308"
+        },
+        {
+          "id": "K",
+          "row": 4,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#4338ca"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_079",
+      "name": "Parking Puzzle 079",
+      "best": 18,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#b45309"
+        },
+        {
+          "id": "C",
+          "row": 0,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "E",
+          "row": 1,
+          "col": 4,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#111827"
+        },
+        {
+          "id": "F",
+          "row": 1,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "G",
+          "row": 2,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "H",
+          "row": 2,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#ef4444"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 0,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "J",
+          "row": 3,
+          "col": 2,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#4338ca"
+        },
+        {
+          "id": "K",
+          "row": 4,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#b45309"
+        },
+        {
+          "id": "L",
+          "row": 4,
+          "col": 4,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#d97706"
+        },
+        {
+          "id": "M",
+          "row": 5,
+          "col": 2,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        }
+      ]
+    },
+    {
+      "id": "parking_pdf_080",
+      "name": "Parking Puzzle 080",
+      "best": 16,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {
+          "id": "A",
+          "row": 1,
+          "col": 3,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#111827",
+          "target": true
+        },
+        {
+          "id": "B",
+          "row": 0,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        },
+        {
+          "id": "C",
+          "row": 1,
+          "col": 1,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#f97316"
+        },
+        {
+          "id": "D",
+          "row": 1,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#111827"
+        },
+        {
+          "id": "E",
+          "row": 2,
+          "col": 0,
+          "length": 3,
+          "direction": "horizontal",
+          "color": "#93c5fd"
+        },
+        {
+          "id": "F",
+          "row": 2,
+          "col": 5,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#f8fafc"
+        },
+        {
+          "id": "G",
+          "row": 3,
+          "col": 1,
+          "length": 2,
+          "direction": "vertical",
+          "color": "#ef4444"
+        },
+        {
+          "id": "H",
+          "row": 3,
+          "col": 2,
+          "length": 3,
+          "direction": "vertical",
+          "color": "#eab308"
+        },
+        {
+          "id": "I",
+          "row": 3,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#4338ca"
+        },
+        {
+          "id": "J",
+          "row": 4,
+          "col": 4,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#b45309"
+        },
+        {
+          "id": "K",
+          "row": 5,
+          "col": 3,
+          "length": 2,
+          "direction": "horizontal",
+          "color": "#d97706"
+        }
+      ]
+    }
+  ]
+}

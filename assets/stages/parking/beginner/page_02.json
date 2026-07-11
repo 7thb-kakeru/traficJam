@@ -1,0 +1,263 @@
+{
+  "category": "Parking Puzzle / Beginner",
+  "source": {
+    "file": "/Users/seven/Library/Mobile Documents/com~apple~CloudDocs/保育園/駐車場パズル.pdf",
+    "page": 2,
+    "range": "017-032"
+  },
+  "stages": [
+    {
+      "id": "parking_pdf_017",
+      "name": "Parking Puzzle 017",
+      "best": 8,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 0, "col": 0, "length": 3, "direction": "vertical", "color": "#93c5fd"},
+        {"id": "C", "row": 1, "col": 2, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "D", "row": 3, "col": 0, "length": 2, "direction": "horizontal", "color": "#f8fafc"},
+        {"id": "E", "row": 4, "col": 1, "length": 2, "direction": "vertical", "color": "#f8fafc"},
+        {"id": "F", "row": 3, "col": 2, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "G", "row": 5, "col": 2, "length": 3, "direction": "horizontal", "color": "#b45309"}
+      ]
+    },
+    {
+      "id": "parking_pdf_018",
+      "name": "Parking Puzzle 018",
+      "best": 6,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 0, "col": 2, "length": 2, "direction": "vertical", "color": "#4338ca"},
+        {"id": "C", "row": 2, "col": 0, "length": 3, "direction": "horizontal", "color": "#f8fafc"},
+        {"id": "D", "row": 2, "col": 4, "length": 2, "direction": "vertical", "color": "#4338ca"},
+        {"id": "E", "row": 3, "col": 1, "length": 2, "direction": "horizontal", "color": "#d97706"},
+        {"id": "F", "row": 4, "col": 1, "length": 2, "direction": "vertical", "color": "#d97706"},
+        {"id": "G", "row": 5, "col": 3, "length": 3, "direction": "horizontal", "color": "#f97316"}
+      ]
+    },
+    {
+      "id": "parking_pdf_019",
+      "name": "Parking Puzzle 019",
+      "best": 8,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 1, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 0, "col": 2, "length": 2, "direction": "vertical", "color": "#eab308"},
+        {"id": "C", "row": 1, "col": 0, "length": 2, "direction": "horizontal", "color": "#ef4444"},
+        {"id": "D", "row": 2, "col": 0, "length": 2, "direction": "vertical", "color": "#b45309"},
+        {"id": "E", "row": 2, "col": 1, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "F", "row": 4, "col": 3, "length": 3, "direction": "horizontal", "color": "#f97316"},
+        {"id": "G", "row": 5, "col": 4, "length": 2, "direction": "horizontal", "color": "#f8fafc"}
+      ]
+    },
+    {
+      "id": "parking_pdf_020",
+      "name": "Parking Puzzle 020",
+      "best": 9,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 1, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 0, "col": 0, "length": 2, "direction": "horizontal", "color": "#eab308"},
+        {"id": "C", "row": 0, "col": 2, "length": 3, "direction": "vertical", "color": "#f97316"},
+        {"id": "D", "row": 1, "col": 0, "length": 2, "direction": "horizontal", "color": "#f8fafc"},
+        {"id": "E", "row": 3, "col": 0, "length": 2, "direction": "vertical", "color": "#eab308"},
+        {"id": "F", "row": 3, "col": 3, "length": 2, "direction": "horizontal", "color": "#93c5fd"},
+        {"id": "G", "row": 2, "col": 5, "length": 2, "direction": "vertical", "color": "#f8fafc"}
+      ]
+    },
+    {
+      "id": "parking_pdf_021",
+      "name": "Parking Puzzle 021",
+      "best": 9,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 0, "col": 2, "length": 2, "direction": "vertical", "color": "#eab308"},
+        {"id": "C", "row": 1, "col": 0, "length": 2, "direction": "horizontal", "color": "#d97706"},
+        {"id": "D", "row": 2, "col": 1, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "E", "row": 2, "col": 4, "length": 2, "direction": "horizontal", "color": "#ef4444"},
+        {"id": "F", "row": 3, "col": 5, "length": 2, "direction": "vertical", "color": "#eab308"},
+        {"id": "G", "row": 4, "col": 1, "length": 2, "direction": "vertical", "color": "#d97706"},
+        {"id": "H", "row": 4, "col": 2, "length": 3, "direction": "horizontal", "color": "#f8fafc"}
+      ]
+    },
+    {
+      "id": "parking_pdf_022",
+      "name": "Parking Puzzle 022",
+      "best": 10,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 1, "length": 3, "direction": "horizontal", "color": "#93c5fd"},
+        {"id": "C", "row": 0, "col": 5, "length": 2, "direction": "vertical", "color": "#f8fafc"},
+        {"id": "D", "row": 2, "col": 2, "length": 3, "direction": "vertical", "color": "#f97316"},
+        {"id": "E", "row": 2, "col": 4, "length": 2, "direction": "horizontal", "color": "#ef4444"},
+        {"id": "F", "row": 4, "col": 4, "length": 2, "direction": "horizontal", "color": "#b45309"}
+      ]
+    },
+    {
+      "id": "parking_pdf_023",
+      "name": "Parking Puzzle 023",
+      "best": 10,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 1, "length": 2, "direction": "horizontal", "color": "#d97706"},
+        {"id": "C", "row": 2, "col": 1, "length": 2, "direction": "vertical", "color": "#eab308"},
+        {"id": "D", "row": 3, "col": 3, "length": 3, "direction": "horizontal", "color": "#f97316"},
+        {"id": "E", "row": 5, "col": 3, "length": 3, "direction": "horizontal", "color": "#93c5fd"}
+      ]
+    },
+    {
+      "id": "parking_pdf_024",
+      "name": "Parking Puzzle 024",
+      "best": 10,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 1, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 1, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "C", "row": 0, "col": 5, "length": 3, "direction": "vertical", "color": "#f97316"},
+        {"id": "D", "row": 2, "col": 1, "length": 2, "direction": "horizontal", "color": "#d97706"},
+        {"id": "E", "row": 3, "col": 1, "length": 3, "direction": "vertical", "color": "#f8fafc"},
+        {"id": "F", "row": 4, "col": 3, "length": 3, "direction": "horizontal", "color": "#93c5fd"},
+        {"id": "G", "row": 5, "col": 3, "length": 2, "direction": "horizontal", "color": "#eab308"}
+      ]
+    },
+    {
+      "id": "parking_pdf_025",
+      "name": "Parking Puzzle 025",
+      "best": 11,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 0, "length": 3, "direction": "vertical", "color": "#93c5fd"},
+        {"id": "C", "row": 1, "col": 2, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "D", "row": 1, "col": 3, "length": 3, "direction": "horizontal", "color": "#93c5fd"},
+        {"id": "E", "row": 3, "col": 1, "length": 2, "direction": "horizontal", "color": "#eab308"},
+        {"id": "F", "row": 4, "col": 1, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "G", "row": 5, "col": 2, "length": 3, "direction": "horizontal", "color": "#b45309"}
+      ]
+    },
+    {
+      "id": "parking_pdf_026",
+      "name": "Parking Puzzle 026",
+      "best": 11,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 1, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 0, "length": 2, "direction": "horizontal", "color": "#ef4444"},
+        {"id": "C", "row": 2, "col": 0, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "D", "row": 2, "col": 1, "length": 2, "direction": "vertical", "color": "#eab308"},
+        {"id": "E", "row": 3, "col": 2, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "F", "row": 3, "col": 4, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "G", "row": 4, "col": 3, "length": 3, "direction": "horizontal", "color": "#f8fafc"}
+      ]
+    },
+    {
+      "id": "parking_pdf_027",
+      "name": "Parking Puzzle 027",
+      "best": 11,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 0, "col": 0, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "C", "row": 1, "col": 1, "length": 2, "direction": "vertical", "color": "#4338ca"},
+        {"id": "D", "row": 2, "col": 2, "length": 2, "direction": "horizontal", "color": "#ef4444"},
+        {"id": "E", "row": 2, "col": 4, "length": 2, "direction": "horizontal", "color": "#ef4444"},
+        {"id": "F", "row": 3, "col": 2, "length": 3, "direction": "horizontal", "color": "#f8fafc"},
+        {"id": "G", "row": 4, "col": 2, "length": 3, "direction": "horizontal", "color": "#f8fafc"}
+      ]
+    },
+    {
+      "id": "parking_pdf_028",
+      "name": "Parking Puzzle 028",
+      "best": 11,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 2, "col": 2, "length": 3, "direction": "vertical", "color": "#b45309"},
+        {"id": "C", "row": 2, "col": 0, "length": 2, "direction": "horizontal", "color": "#eab308"},
+        {"id": "D", "row": 3, "col": 0, "length": 2, "direction": "vertical", "color": "#f8fafc"},
+        {"id": "E", "row": 4, "col": 3, "length": 2, "direction": "horizontal", "color": "#f97316"},
+        {"id": "F", "row": 5, "col": 3, "length": 2, "direction": "horizontal", "color": "#93c5fd"},
+        {"id": "G", "row": 4, "col": 5, "length": 2, "direction": "vertical", "color": "#eab308"}
+      ]
+    },
+    {
+      "id": "parking_pdf_029",
+      "name": "Parking Puzzle 029",
+      "best": 11,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 0, "length": 3, "direction": "vertical", "color": "#93c5fd"},
+        {"id": "C", "row": 3, "col": 1, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "D", "row": 1, "col": 3, "length": 3, "direction": "horizontal", "color": "#b45309"},
+        {"id": "E", "row": 4, "col": 1, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "F", "row": 4, "col": 3, "length": 2, "direction": "horizontal", "color": "#f97316"},
+        {"id": "G", "row": 3, "col": 5, "length": 2, "direction": "vertical", "color": "#d97706"}
+      ]
+    },
+    {
+      "id": "parking_pdf_030",
+      "name": "Parking Puzzle 030",
+      "best": 11,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 0, "length": 2, "direction": "horizontal", "color": "#eab308"},
+        {"id": "C", "row": 2, "col": 0, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "D", "row": 2, "col": 1, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "E", "row": 3, "col": 2, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "F", "row": 3, "col": 4, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "G", "row": 4, "col": 3, "length": 3, "direction": "horizontal", "color": "#f8fafc"}
+      ]
+    },
+    {
+      "id": "parking_pdf_031",
+      "name": "Parking Puzzle 031",
+      "best": 12,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 0, "col": 0, "length": 3, "direction": "vertical", "color": "#f8fafc"},
+        {"id": "C", "row": 0, "col": 1, "length": 2, "direction": "horizontal", "color": "#f8fafc"},
+        {"id": "D", "row": 2, "col": 2, "length": 3, "direction": "horizontal", "color": "#93c5fd"},
+        {"id": "E", "row": 4, "col": 1, "length": 2, "direction": "horizontal", "color": "#4338ca"},
+        {"id": "F", "row": 4, "col": 3, "length": 2, "direction": "vertical", "color": "#ef4444"},
+        {"id": "G", "row": 5, "col": 4, "length": 2, "direction": "horizontal", "color": "#f97316"}
+      ]
+    },
+    {
+      "id": "parking_pdf_032",
+      "name": "Parking Puzzle 032",
+      "best": 12,
+      "exitEdge": "bottom",
+      "exitIndex": 3,
+      "vehicles": [
+        {"id": "A", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#111827", "target": true},
+        {"id": "B", "row": 1, "col": 1, "length": 2, "direction": "horizontal", "color": "#eab308"},
+        {"id": "C", "row": 0, "col": 5, "length": 2, "direction": "vertical", "color": "#f8fafc"},
+        {"id": "D", "row": 2, "col": 1, "length": 2, "direction": "vertical", "color": "#f8fafc"},
+        {"id": "E", "row": 3, "col": 3, "length": 3, "direction": "horizontal", "color": "#b45309"},
+        {"id": "F", "row": 5, "col": 3, "length": 3, "direction": "horizontal", "color": "#93c5fd"}
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "files": [
+    "assets/stages.json",
+    "assets/stages/parking/beginner/page_01.json",
+    "assets/stages/parking/beginner/page_02.json",
+    "assets/stages/parking/beginner/page_03.json",
+    "assets/stages/parking/beginner/page_04.json",
+    "assets/stages/parking/beginner/page_05.json"
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "stages": [
+    {
+      "id": "garage_01",
+      "name": "Downtown Garage",
+      "best": 11,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 0, "length": 2, "direction": "horizontal", "color": "#ef4444", "target": true},
+        {"id": "B", "row": 0, "col": 0, "length": 2, "direction": "vertical", "color": "#22c55e"},
+        {"id": "C", "row": 0, "col": 3, "length": 3, "direction": "vertical", "color": "#3b82f6"},
+        {"id": "D", "row": 0, "col": 4, "length": 2, "direction": "horizontal", "color": "#eab308"},
+        {"id": "E", "row": 3, "col": 0, "length": 3, "direction": "horizontal", "color": "#a855f7"},
+        {"id": "F", "row": 3, "col": 3, "length": 2, "direction": "vertical", "color": "#f97316"},
+        {"id": "G", "row": 4, "col": 4, "length": 2, "direction": "horizontal", "color": "#14b8a6"}
+      ]
+    },
+    {
+      "id": "garage_02",
+      "name": "Neon Junction",
+      "best": 16,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 1, "length": 2, "direction": "horizontal", "color": "#ef4444", "target": true},
+        {"id": "B", "row": 0, "col": 0, "length": 3, "direction": "vertical", "color": "#22c55e"},
+        {"id": "C", "row": 0, "col": 1, "length": 2, "direction": "horizontal", "color": "#3b82f6"},
+        {"id": "D", "row": 0, "col": 4, "length": 3, "direction": "vertical", "color": "#eab308"},
+        {"id": "E", "row": 3, "col": 0, "length": 2, "direction": "horizontal", "color": "#a855f7"},
+        {"id": "F", "row": 3, "col": 2, "length": 3, "direction": "vertical", "color": "#f97316"},
+        {"id": "G", "row": 4, "col": 3, "length": 3, "direction": "horizontal", "color": "#14b8a6"},
+        {"id": "H", "row": 5, "col": 0, "length": 2, "direction": "horizontal", "color": "#84cc16"}
+      ]
+    },
+    {
+      "id": "garage_03",
+      "name": "Harbor Stack",
+      "best": 22,
+      "vehicles": [
+        {"id": "A", "row": 2, "col": 0, "length": 2, "direction": "horizontal", "color": "#ef4444", "target": true},
+        {"id": "B", "row": 0, "col": 0, "length": 2, "direction": "horizontal", "color": "#22c55e"},
+        {"id": "C", "row": 0, "col": 2, "length": 3, "direction": "vertical", "color": "#3b82f6"},
+        {"id": "D", "row": 0, "col": 3, "length": 2, "direction": "vertical", "color": "#eab308"},
+        {"id": "E", "row": 0, "col": 4, "length": 2, "direction": "horizontal", "color": "#a855f7"},
+        {"id": "F", "row": 3, "col": 0, "length": 3, "direction": "vertical", "color": "#f97316"},
+        {"id": "G", "row": 3, "col": 1, "length": 2, "direction": "horizontal", "color": "#14b8a6"},
+        {"id": "H", "row": 3, "col": 4, "length": 3, "direction": "vertical", "color": "#84cc16"},
+        {"id": "I", "row": 5, "col": 1, "length": 3, "direction": "horizontal", "color": "#06b6d4"}
+      ]
+    }
+  ]
+}
